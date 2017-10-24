@@ -1,3 +1,3 @@
 # Table of Contents 
-- [zsh aliases](#)
+- [zsh functions](#zsh functions)
 - fzf bindings
